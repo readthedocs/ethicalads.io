@@ -3,12 +3,13 @@
 
 {% block content %}
 {#
-  To add a new documentation takeover, append an entry to this list.
-  Each entry renders a card in the "Available documentation takeovers" grid below.
+  To add a new premium placement, append an entry to this list.
+  Each entry renders a card in the "Available placements" grid below.
 #}
 {% set placements = [
   {
     "name": "Flask",
+    "title": "Flask documentation",
     "subtitle": "Python's lightweight WSGI web framework",
     "url": "/advertisers/placements/flask/",
     "logo": "/images/pages/testimonials/flask.svg",
@@ -25,6 +26,7 @@
   },
   {
     "name": "SQLAlchemy",
+    "title": "SQLAlchemy documentation",
     "subtitle": "The Python SQL toolkit and ORM",
     "url": "/advertisers/placements/sqlalchemy/",
     "logo": "/images/pages/testimonials/sqlalchemy.svg",
@@ -49,20 +51,20 @@
       <div class="col-12 col-md-10 col-lg-8">
 
         <span class="badge badge-pill badge-primary-soft mb-3">
-          <span class="h6 text-uppercase">Premium placements</span>
+          <span class="h6 text-uppercase">Exclusive sponsorships</span>
         </span>
 
         <!-- Heading -->
-        <h1 class="display-3 font-weight-light mb-4" data-aos="fade-up">Documentation takeovers</h1>
+        <h1 class="display-3 font-weight-light mb-4" data-aos="fade-up">Premium takeover placements</h1>
 
         <!-- Text -->
         <p class="font-size-lg text-gray-800 mb-6" data-aos="fade-up" data-aos-delay="100">
-          Own the ad placement on high-traffic open source documentation sites or other premium propertieswith flat-rate, 100% share-of-voice campaigns. Your brand is the only advertiser on the docs for the duration of your run, with zero ad rotation and direct support for open source maintainers.
+          Own the ad placement on high-traffic open source documentation sites and other premium properties with flat-rate, 100% share-of-voice campaigns. Your brand is the only advertiser on the site for the duration of your run, with zero ad rotation and direct support for open source maintainers.
         </p>
 
         <div class="d-flex flex-column flex-sm-row justify-content-center" data-aos="fade-up" data-aos-delay="200">
-          <a href="#takeovers" class="btn btn-primary lift mr-sm-3 mb-3 mb-sm-0">
-            <span>Browse available takeovers</span>
+          <a href="#placements" class="btn btn-primary lift mr-sm-3 mb-3 mb-sm-0">
+            <span>Browse available placements</span>
           </a>
           <a href="/contact/" class="btn btn-outline-primary lift">
             <span>Contact us</span>
@@ -75,15 +77,15 @@
 </section>
 
 
-<!-- Available Takeovers
+<!-- Available Placements
 ================================================== -->
-<section class="py-10 bg-gray-100" id="takeovers">
+<section class="py-10 bg-gray-100" id="placements">
   <div class="container">
     <div class="row justify-content-center text-center mb-8">
       <div class="col-12 col-md-10 col-lg-8">
-        <h2 class="font-weight-bold mb-3">Available documentation takeovers</h2>
+        <h2 class="font-weight-bold mb-3">Available placements</h2>
         <p class="font-size-lg text-gray-800 mb-0">
-          Choose a documentation property below to see traffic details, placement screenshots, and weekly or monthly flat-rate pricing.
+          Choose a property below to see traffic details, placement screenshots, and weekly or monthly flat-rate pricing.
         </p>
       </div>
     </div>
@@ -102,7 +104,7 @@
             <!-- Title & Subtitle -->
             <div class="text-center mb-4">
               <h3 class="font-weight-bold mb-1">
-                <a href="{{ placement.url }}" class="text-reset text-decoration-none">{{ placement.name }} documentation</a>
+                <a href="{{ placement.url }}" class="text-reset text-decoration-none">{{ placement.title }}</a>
               </h3>
               <p class="small text-uppercase text-muted mb-0">{{ placement.subtitle }}</p>
             </div>
@@ -145,7 +147,7 @@
             </ul>
 
             <a href="{{ placement.url }}" class="btn btn-primary btn-block lift">
-              <span>View {{ placement.name }} takeover</span>
+              <span>View {{ placement.name }} placement</span>
               <i class="fe fe-arrow-right ml-2"></i>
             </a>
 
@@ -159,7 +161,7 @@
       <div class="col-12 col-lg-10">
         <div class="alert alert-light border mb-0 text-center">
           <span class="text-gray-800">
-            <strong>More documentation properties coming soon.</strong> Interested in sponsoring another open source project, or maintain a high-traffic docs site? <a href="/contact/">Contact us</a> or learn about <a href="/publishers/">becoming an EthicalAds publisher</a>.
+            <strong>More premium placements coming soon.</strong> Interested in sponsoring another open source project, or maintain a high-traffic developer site? <a href="/contact/">Contact us</a> or learn about <a href="/publishers/">becoming an EthicalAds publisher</a>.
           </span>
         </div>
       </div>
@@ -168,13 +170,13 @@
 </section>
 
 
-<!-- Why Documentation Takeovers Work
+<!-- Why Premium Placements Work
 ================================================== -->
 <section class="py-10">
   <div class="container">
     <div class="row justify-content-center text-center mb-8">
       <div class="col-12 col-md-9">
-        <h2 class="font-weight-bold mb-3">Why exclusive documentation takeovers work</h2>
+        <h2 class="font-weight-bold mb-3">Why exclusive premium placements work</h2>
         <p class="font-size-lg text-gray-800">Stand out across trusted developer resources without surveillance tracking or ad clutter.</p>
       </div>
     </div>
@@ -185,7 +187,7 @@
           <svg width="24" height="24" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><g fill="none" fill-rule="evenodd"><path d="M0 0h24v24H0z"></path><rect fill="#335EEA" opacity=".3" x="4" y="4" width="16" height="16" rx="2"></rect><path d="M9 9h6v6H9z" fill="#335EEA"></path></g></svg>
         </div>
         <h3>Complete share of voice</h3>
-        <p class="text-gray-800 mb-0">Your brand is the only advertiser on the documentation for your entire weekly or monthly run, with zero competing ads and zero rotation.</p>
+        <p class="text-gray-800 mb-0">Your brand is the only advertiser on the site for your entire weekly or monthly run, with zero competing ads and zero rotation.</p>
       </div>
 
       <div class="col-12 col-md-4 mb-6 mb-md-0 text-center" data-aos="fade-up" data-aos-delay="50">
@@ -214,37 +216,37 @@
   <div class="container">
     <div class="row justify-content-center text-center mb-8">
       <div class="col-12 col-md-8">
-        <h2 class="font-weight-bold mb-3">Frequently asked questions about documentation takeovers</h2>
+        <h2 class="font-weight-bold mb-3">Frequently asked questions about takeovers</h2>
         <p class="lead text-gray-800">How our exclusive sponsorships work alongside the broader EthicalAds network.</p>
       </div>
     </div>
 
     <div class="row mb-5">
       <div class="col-md-6 mb-5">
-        <h4 class="font-weight-bold" id="faq-difference">How are takeovers different from standard EthicalAds campaigns?</h4>
+        <h4 class="font-weight-bold" id="faq-difference">How are premium placements different from standard EthicalAds campaigns?</h4>
         <p class="text-gray-800">
-          Standard EthicalAds campaigns are <a href="/advertisers/pricing/">priced per impression (CPM)</a> and rotate across hundreds of developer sites based on contextual topic matching. Documentation takeovers are dedicated, flat-rate sponsorships where you own 100% of the ad impressions on a single property.
+          Standard EthicalAds campaigns are <a href="/advertisers/pricing/">priced per impression (CPM)</a> and rotate across hundreds of developer sites based on contextual topic matching. Premium takeover placements are dedicated, flat-rate sponsorships where you own 100% of the ad impressions on a single property.
         </p>
       </div>
       <div class="col-md-6 mb-5">
         <h4 class="font-weight-bold" id="faq-booking">How do booking and availability work?</h4>
         <p class="text-gray-800">
-          Because each takeover is exclusive to one advertiser at a time, slots are reserved on a first-come, first-served basis for weekly or monthly runs. Select a property above to view details and request upcoming availability.
+          Because each placement is exclusive to one advertiser at a time, slots are reserved on a first-come, first-served basis for weekly or monthly runs. Select a property above to view details and request upcoming availability.
         </p>
       </div>
     </div>
 
     <div class="row mb-5">
       <div class="col-md-6 mb-5">
-        <h4 class="font-weight-bold" id="faq-network-stack">Can I run a takeover alongside regular network campaigns?</h4>
+        <h4 class="font-weight-bold" id="faq-network-stack">Can I run a premium placement alongside regular network campaigns?</h4>
         <p class="text-gray-800">
-          Yes. Many advertisers pair a documentation takeover with a broader <a href="/advertisers/topics/backend-web/">Backend Web</a> or <a href="/advertisers/">network-wide campaign</a> to combine prominent ownership on a flagship project with reach across hundreds of developer sites.
+          Yes. Many advertisers pair a premium takeover placement with a broader <a href="/advertisers/topics/backend-web/">Backend Web</a> or <a href="/advertisers/">network-wide campaign</a> to combine prominent ownership on a flagship project with reach across hundreds of developer sites.
         </p>
       </div>
       <div class="col-md-6 mb-5">
-        <h4 class="font-weight-bold" id="faq-other-properties">Can I request a takeover on another documentation site?</h4>
+        <h4 class="font-weight-bold" id="faq-other-properties">Can I request a premium placement on another developer site?</h4>
         <p class="text-gray-800">
-          We are actively expanding takeovers to more of our best and top-performing publishers.
+          We are actively expanding premium placements to more of our best and top-performing publishers.
           <a href="/contact/">Contact us</a> to let us know which projects or technologies you want to reach,
           or see our <a href="/publishers/list/">publisher list</a> for examples of sites on our network.
         </p>
