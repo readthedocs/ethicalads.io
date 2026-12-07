@@ -28,6 +28,6 @@ topics_publishers_category1: module
 topics_publishers_image2: <img src="/theme/img/topics-publishers/linuxmint.png" alt="Linux Mint User Guide">
 topics_publishers_text2: <a href="https://linuxmint-user-guide.readthedocs.io/">Linux Mint User Guide</a>
 topics_publishers_category2: articles
-topics_publishers_image3: <img src="/theme/img/topics-publishers/dailydev.png" alt="daily.dev">
-topics_publishers_text3: <a href="https://daily.dev">daily.dev</a>
-topics_publishers_category3: project
+topics_publishers_image3: <img src="/images/pages/testimonials/readthedocs-wordmark-dark.svg" alt="Read the Docs">
+topics_publishers_text3: <a href="https://about.readthedocs.com/">Read the Docs</a>
+topics_publishers_category3: docs
