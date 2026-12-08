@@ -264,18 +264,18 @@ It's a great way to get a sense of who's on our network.
 
 
     <!-- Publisher 3 -->
-    <div class="card card-border shadow-light-lg border-top border-info">
+    <div class="card card-border shadow-light-lg border-top border-success">
       <div class="card-body text-center">
 
         <!-- Image -->
         <div class="img-fluid mb-5 w-50 mx-auto">
-          <img src="/theme/img/topics-publishers/dailydev.png" alt="daily.dev">
+          <img src="/images/pages/testimonials/readthedocs-wordmark-dark.svg" alt="Read the Docs">
         </div>
 
         <!-- Text -->
-        <p class="text-gray-700 mb-2 small"><a href="https://daily.dev">daily.dev</a></p>
+        <p class="text-gray-700 mb-2 small"><a href="https://about.readthedocs.com/">Read the Docs</a></p>
 
-          <span class="badge badge-info-soft">Project</span>
+          <span class="badge badge-success-soft">Docs</span>
 
       </div>
     </div>
